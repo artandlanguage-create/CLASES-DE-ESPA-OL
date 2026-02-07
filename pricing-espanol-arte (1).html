@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Online - Clases de Español Online a través del Arte</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+<section class="al-block-pricing-online">
+  <style>
+    .al-block-pricing-online {
+      background: linear-gradient(180deg, #E3F2FD 0%, #F3E5F5 100%);
+      padding: 80px 20px;
+    }
+    .al-pricing-online-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .al-pricing-online-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .al-pricing-online-header h2 {
+      font-size: 38px;
+      color: #2C3E50;
+      margin: 0 0 15px 0;
+      font-weight: 700;
+      font-family: 'Arial', sans-serif;
+    }
+    .al-pricing-online-header h2 span {
+      color: #9C27B0;
+    }
+    .al-pricing-online-header p {
+      font-size: 18px;
+      color: #5A6C7D;
+      margin: 0;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .al-pricing-online-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-bottom: 50px;
+    }
+    .al-pricing-online-card {
+      background: white;
+      border-radius: 25px;
+      padding: 40px 35px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      border: 3px solid transparent;
+      position: relative;
+      overflow: hidden;
+    }
+    .al-pricing-online-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 8px;
+      background: linear-gradient(90deg, #9C27B0 0%, #BA68C8 100%);
+    }
+    .al-pricing-online-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+      border-color: #9C27B0;
+    }
+    .al-pricing-online-card.featured {
+      border-color: #FF6B9D;
+      transform: scale(1.05);
+    }
+    .al-pricing-online-card.featured::before {
+      background: linear-gradient(90deg, #FF6B9D 0%, #FF8FAB 100%);
+    }
+    .al-pricing-online-card.featured:hover {
+      transform: scale(1.08) translateY(-10px);
+    }
+    .al-pricing-online-badge {
+      position: absolute;
+      top: 25px;
+      right: 25px;
+      background: linear-gradient(135deg, #FFD700 0%, #FFC107 100%);
+      color: #2C3E50;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 4px 15px rgba(255,193,7,0.4);
+    }
+    .al-pricing-online-plan-name {
+      font-size: 26px;
+      color: #2C3E50;
+      font-weight: 700;
+      margin: 0 0 15px 0;
+      text-align: center;
+    }
+    .al-pricing-online-plan-desc {
+      font-size: 15px;
+      color: #5A6C7D;
+      margin: 0 0 25px 0;
+      text-align: center;
+      line-height: 1.6;
+    }
+    .al-pricing-online-price-wrapper {
+      text-align: center;
+      margin-bottom: 30px;
+      padding: 25px 20px;
+      background: linear-gradient(135deg, #F3E5F5 0%, #E1BEE7 100%);
+      border-radius: 15px;
+    }
+    .al-pricing-online-price {
+      font-size: 48px;
+      font-weight: 900;
+      color: #9C27B0;
+      line-height: 1;
+      margin: 0 0 5px 0;
+    }
+    .al-pricing-online-price span {
+      font-size: 28px;
+    }
+    .al-pricing-online-period {
+      font-size: 16px;
+      color: #5A6C7D;
+      margin: 0;
+    }
+    .al-pricing-online-features {
+      margin-bottom: 30px;
+    }
+    .al-pricing-online-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 15px;
+      font-size: 15px;
+      color: #455A64;
+      line-height: 1.6;
+    }
+    .al-pricing-online-feature::before {
+      content: '✓';
+      background: #9C27B0;
+      color: white;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      flex-shrink: 0;
+      font-size: 14px;
+    }
+    .al-pricing-online-cta-btn {
+      display: block;
+      width: 100%;
+      padding: 18px 30px;
+      background: linear-gradient(135deg, #9C27B0 0%, #BA68C8 100%);
+      color: white;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(156,39,176,0.3);
+      transition: all 0.3s ease;
+      border: none;
+    }
+    .al-pricing-online-cta-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(156,39,176,0.4);
+    }
+    .al-pricing-online-card.featured .al-pricing-online-cta-btn {
+      background: linear-gradient(135deg, #FF6B9D 0%, #FF8FAB 100%);
+      box-shadow: 0 6px 20px rgba(255,107,157,0.3);
+    }
+    .al-pricing-online-card.featured .al-pricing-online-cta-btn:hover {
+      box-shadow: 0 10px 30px rgba(255,107,157,0.4);
+    }
+    .al-pricing-online-benefits {
+      background: linear-gradient(135deg, #FFF9C4 0%, #FFF59D 100%);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(255,193,7,0.2);
+      border: 3px solid #FFD54F;
+      margin-bottom: 50px;
+    }
+    .al-pricing-online-benefits h3 {
+      font-size: 24px;
+      color: #2C3E50;
+      margin: 0 0 25px 0;
+      font-weight: 700;
+      text-align: center;
+    }
+    .al-pricing-online-benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .al-pricing-online-benefit-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: white;
+      padding: 15px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+    .al-pricing-online-benefit-icon {
+      font-size: 28px;
+      flex-shrink: 0;
+    }
+    .al-pricing-online-benefit-text {
+      font-size: 15px;
+      color: #2C3E50;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .al-pricing-online-notes {
+      background: white;
+      padding: 35px 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      border-left: 5px solid #4CAF50;
+    }
+    .al-pricing-online-notes h3 {
+      font-size: 22px;
+      color: #2C3E50;
+      margin: 0 0 20px 0;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .al-pricing-online-notes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .al-pricing-online-notes li {
+      font-size: 16px;
+      color: #455A64;
+      margin-bottom: 12px;
+      line-height: 1.7;
+      padding-left: 25px;
+      position: relative;
+    }
+    .al-pricing-online-notes li::before {
+      content: '•';
+      position: absolute;
+      left: 8px;
+      color: #4CAF50;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .al-pricing-online-notes li:last-child {
+      margin-bottom: 0;
+    }
+    @media (max-width: 768px) {
+      .al-block-pricing-online {
+        padding: 60px 15px;
+      }
+      .al-pricing-online-header h2 {
+        font-size: 30px;
+      }
+      .al-pricing-online-cards {
+        gap: 25px;
+      }
+      .al-pricing-online-card {
+        padding: 35px 25px;
+      }
+      .al-pricing-online-card.featured {
+        transform: scale(1);
+      }
+      .al-pricing-online-card.featured:hover {
+        transform: translateY(-10px);
+      }
+      .al-pricing-online-price {
+        font-size: 40px;
+      }
+      .al-pricing-online-benefits {
+        padding: 30px 25px;
+      }
+      .al-pricing-online-notes {
+        padding: 25px 20px;
+      }
+    }
+  </style>
+
+  <div class="al-pricing-online-container">
+    <div class="al-pricing-online-header">
+      <h2>Clases de Español <span>Online</span> a través del Arte</h2>
+      <p>Aprende desde casa con clases en vivo, personalizadas y divertidas. Sin traslados, sin complicaciones.</p>
+    </div>
+
+    <div class="al-pricing-online-benefits">
+      <h3>🌟 Beneficios de Nuestras Clases Online</h3>
+      <div class="al-pricing-online-benefits-grid">
+        <div class="al-pricing-online-benefit-item">
+          <span class="al-pricing-online-benefit-icon">💻</span>
+          <span class="al-pricing-online-benefit-text">100% en vivo, no grabadas</span>
+        </div>
+        <div class="al-pricing-online-benefit-item">
+          <span class="al-pricing-online-benefit-icon">🏠</span>
+          <span class="al-pricing-online-benefit-text">Aprende desde casa</span>
+        </div>
+        <div class="al-pricing-online-benefit-item">
+          <span class="al-pricing-online-benefit-icon">🎨</span>
+          <span class="al-pricing-online-benefit-text">Método Arte + Idioma</span>
+        </div>
+        <div class="al-pricing-online-benefit-item">
+          <span class="al-pricing-online-benefit-icon">👨‍🏫</span>
+          <span class="al-pricing-online-benefit-text">Profesores certificados</span>
+        </div>
+        <div class="al-pricing-online-benefit-item">
+          <span class="al-pricing-online-benefit-icon">⏰</span>
+          <span class="al-pricing-online-benefit-text">Horarios flexibles</span>
+        </div>
+        <div class="al-pricing-online-benefit-item">
+          <span class="al-pricing-online-benefit-icon">📱</span>
+          <span class="al-pricing-online-benefit-text">Plataforma fácil de usar</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="al-pricing-online-cards">
+      <div class="al-pricing-online-card">
+        <h3 class="al-pricing-online-plan-name">Plan Básico Online</h3>
+        <p class="al-pricing-online-plan-desc">Perfecto para comenzar con el español desde casa</p>
+        
+        <div class="al-pricing-online-price-wrapper">
+          <div class="al-pricing-online-price">$1,190<span>/mes</span></div>
+          <p class="al-pricing-online-period">4 clases al mes (1 clase por semana)</p>
+        </div>
+
+        <div class="al-pricing-online-features">
+          <div class="al-pricing-online-feature">Clases en vivo de 45-60 minutos</div>
+          <div class="al-pricing-online-feature">Profesor certificado dedicado</div>
+          <div class="al-pricing-online-feature">Método Art & Language exclusivo</div>
+          <div class="al-pricing-online-feature">Materiales digitales incluidos</div>
+          <div class="al-pricing-online-feature">Reporte mensual de progreso</div>
+          <div class="al-pricing-online-feature">Acceso a plataforma educativa</div>
+        </div>
+
+        <a href="https://wa.me/5215513099508?text=Hola!%20Me%20interesa%20el%20*Plan%20B%C3%A1sico%20Online*%20de%20Clases%20de%20Espa%C3%B1ol%20a%20trav%C3%A9s%20del%20Arte%20(%244%20clases%20al%20mes%20-%20%241%2C190).%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="al-pricing-online-cta-btn" target="_blank" rel="noopener">
+          Contratar Plan Básico
+        </a>
+      </div>
+
+      <div class="al-pricing-online-card featured">
+        <div class="al-pricing-online-badge">⭐ Más Popular</div>
+        <h3 class="al-pricing-online-plan-name">Plan Estándar Online</h3>
+        <p class="al-pricing-online-plan-desc">La mejor opción para avances rápidos y constantes</p>
+        
+        <div class="al-pricing-online-price-wrapper">
+          <div class="al-pricing-online-price">$2,360<span>/mes</span></div>
+          <p class="al-pricing-online-period">8 clases al mes (2 clases por semana)</p>
+        </div>
+
+        <div class="al-pricing-online-features">
+          <div class="al-pricing-online-feature">Clases en vivo de 45-60 minutos</div>
+          <div class="al-pricing-online-feature">Profesor certificado dedicado</div>
+          <div class="al-pricing-online-feature">Método Art & Language exclusivo</div>
+          <div class="al-pricing-online-feature">Materiales digitales incluidos</div>
+          <div class="al-pricing-online-feature">Reportes detallados de progreso</div>
+          <div class="al-pricing-online-feature">Acceso a plataforma educativa</div>
+          <div class="al-pricing-online-feature">1 reprogramación gratis al mes</div>
+          <div class="al-pricing-online-feature">Soporte directo vía WhatsApp</div>
+          <div class="al-pricing-online-feature">Actividades complementarias</div>
+        </div>
+
+        <a href="https://wa.me/5215513099508?text=Hola!%20Me%20interesa%20el%20*Plan%20Est%C3%A1ndar%20Online*%20de%20Clases%20de%20Espa%C3%B1ol%20a%20trav%C3%A9s%20del%20Arte%20(8%20clases%20al%20mes%20-%20%242%2C360).%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="al-pricing-online-cta-btn" target="_blank" rel="noopener">
+          Contratar Plan Estándar
+        </a>
+      </div>
+
+      <div class="al-pricing-online-card">
+        <h3 class="al-pricing-online-plan-name">Plan Intensivo Online</h3>
+        <p class="al-pricing-online-plan-desc">Para resultados excepcionales en menor tiempo</p>
+        
+        <div class="al-pricing-online-price-wrapper">
+          <div class="al-pricing-online-price">$3,480<span>/mes</span></div>
+          <p class="al-pricing-online-period">12 clases al mes (3 clases por semana)</p>
+        </div>
+
+        <div class="al-pricing-online-features">
+          <div class="al-pricing-online-feature">Clases en vivo de 45-60 minutos</div>
+          <div class="al-pricing-online-feature">Profesor certificado dedicado</div>
+          <div class="al-pricing-online-feature">Método Art & Language exclusivo</div>
+          <div class="al-pricing-online-feature">Materiales digitales premium</div>
+          <div class="al-pricing-online-feature">Reportes quincenales detallados</div>
+          <div class="al-pricing-online-feature">Acceso prioritario a plataforma</div>
+          <div class="al-pricing-online-feature">2 reprogramaciones gratis al mes</div>
+          <div class="al-pricing-online-feature">Soporte prioritario 24/7</div>
+          <div class="al-pricing-online-feature">Actividades extra y proyectos</div>
+          <div class="al-pricing-online-feature">Evaluaciones trimestrales</div>
+        </div>
+
+        <a href="https://wa.me/5215513099508?text=Hola!%20Me%20interesa%20el%20*Plan%20Intensivo%20Online*%20de%20Clases%20de%20Espa%C3%B1ol%20a%20trav%C3%A9s%20del%20Arte%20(12%20clases%20al%20mes%20-%20%243%2C480).%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="al-pricing-online-cta-btn" target="_blank" rel="noopener">
+          Contratar Plan Intensivo
+        </a>
+      </div>
+    </div>
+
+    <div class="al-pricing-online-notes">
+      <h3>💡 Información Importante sobre Clases Online</h3>
+      <ul>
+        <li><strong>Clase de prueba gratuita:</strong> Agenda tu primera clase online sin costo para conocer la plataforma, al profesor y nuestro método.</li>
+        <li><strong>Requisitos técnicos mínimos:</strong> Computadora, tablet o smartphone con cámara y micrófono, conexión a internet estable. Te ayudamos con la configuración.</li>
+        <li><strong>Plataforma intuitiva:</strong> Usamos Zoom o Google Meet, plataformas seguras y fáciles de usar. No necesitas ser experto en tecnología.</li>
+        <li><strong>Descuento por hermanos:</strong> Si inscribes a dos o más hijos en clases online, obtén 15% de descuento en el segundo plan y subsecuentes.</li>
+        <li><strong>Flexibilidad total:</strong> Puedes pausar, cambiar o cancelar tu plan con 15 días de anticipación sin penalizaciones.</li>
+        <li><strong>Materiales digitales incluidos:</strong> Todos los recursos, actividades y materiales se comparten digitalmente. Solo necesitas papel, colores y ganas de aprender.</li>
+        <li><strong>Grabaciones disponibles:</strong> Aunque las clases son en vivo, puedes solicitar la grabación de sesiones específicas para repasar (solo planes Estándar e Intensivo).</li>
+        <li><strong>Horarios flexibles:</strong> Clases disponibles en la mañana, tarde y fines de semana. Tú eliges el horario que mejor funcione para tu familia.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
